@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkillPath AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>🚀 SkillPath </h1>
+    <p>Your Smart Career Guide</p>
+</div>
+
+<div class="container">
+
+<div id="formSection">
+<form id="skillForm">
+
+<!-- ✅ NAME -->
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="text" id="degree" placeholder="Your Degree" required>
+
+<!-- ✅ 51+ INTEREST -->
+<select id="interest" required>
+<option value="">Select Interest</option>
+
+<option value="IT">IT</option>
+<option>Java</option>
+<option>Python</option>
+<option>Full Stack</option>
+<option>Frontend</option>
+<option>Backend</option>
+<option>Data Science</option>
+<option>Machine Learning</option>
+<option>AI</option>
+<option>Cyber Security</option>
+<option>Cloud Computing</option>
+<option>DevOps</option>
+<option>Software Testing</option>
+<option>Mobile App Dev</option>
+<option>Game Development</option>
+
+<option>UI/UX Design</option>
+<option>Graphic Design</option>
+<option>Video Editing</option>
+<option>Animation</option>
+<option>VFX</option>
+
+<option>Mechanical</option>
+<option>Civil</option>
+<option>Electrical</option>
+<option>Electronics</option>
+
+<option>MBA</option>
+<option>Digital Marketing</option>
+<option>Finance</option>
+<option>HR</option>
+<option>Sales</option>
+
+<option>Nursing</option>
+<option>Medical Coding</option>
+<option>Lab Technician</option>
+
+<option>Banking</option>
+<option>Tally</option>
+<option>Accounting</option>
+
+<option>Photography</option>
+<option>Content Writing</option>
+<option>Teaching</option>
+<option>Law</option>
+<option>Architecture</option>
+
+<option>Hotel Management</option>
+<option>Aviation</option>
+<option>Logistics</option>
+<option>Supply Chain</option>
+
+<option>Fashion Design</option>
+<option>Interior Design</option>
+
+<option>Agriculture</option>
+<option>Food Technology</option>
+
+<option>Entrepreneurship</option>
+<option>Freelancing</option>
+
+</select>
+
+<!-- ✅ ALL DISTRICTS + PONDICHERRY -->
+<select id="location" required>
+<option value="">Select District</option>
+
+<option>Chennai</option>
+<option>Coimbatore</option>
+<option>Cuddalore</option>
+<option>Dharmapuri</option>
+<option>Dindigul</option>
+<option>Erode</option>
+<option>Kallakurichi</option>
+<option>Kanchipuram</option>
+<option>Kanyakumari</option>
+<option>Karur</option>
+<option>Krishnagiri</option>
+<option>Madurai</option>
+<option>Mayiladuthurai</option>
+<option>Nagapattinam</option>
+<option>Namakkal</option>
+<option>Nilgiris</option>
+<option>Perambalur</option>
+<option>Pudukkottai</option>
+<option>Ramanathapuram</option>
+<option>Ranipet</option>
+<option>Salem</option>
+<option>Sivagangai</option>
+<option>Tenkasi</option>
+<option>Thanjavur</option>
+<option>Theni</option>
+<option>Thoothukudi</option>
+<option>Tiruchirappalli</option>
+<option>Tirunelveli</option>
+<option>Tirupathur</option>
+<option>Tiruppur</option>
+<option>Tiruvallur</option>
+<option>Tiruvannamalai</option>
+<option>Tiruvarur</option>
+<option>Vellore</option>
+<option>Viluppuram</option>
+<option>Virudhunagar</option>
+
+<option>Pondicherry</option> <!-- ✅ Added -->
+
+</select>
+
+<button type="submit">Get Guidance</button>
+
+</form>
+</div>
+
+<div id="resultSection" style="display:none;">
+<div id="result"></div>
+
+<a href="https://copilot.microsoft.com" target="_blank" class="copilotBtn">
+🤖 Ask Copilot
+</a>
+
+<button onclick="goBack()">🔙 Back</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
